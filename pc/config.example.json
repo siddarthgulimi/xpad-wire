@@ -1,0 +1,14 @@
+{
+  "host": "127.0.0.1",
+  "port": 7777,
+  "device_port": 7777,
+  "spawn_iproxy": true,
+  "deadzone": 0.06,
+  "invert_y": false,
+  "swap_sticks": false,
+  "force_preset": null,
+  "timeout_ms": 750,
+  "retry_sec": 1.5,
+  "verbose": true,
+  "log_file": "xpad.log"
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+ios/XpadIOS.xcodeproj/
+ios/build/
+.DS_Store

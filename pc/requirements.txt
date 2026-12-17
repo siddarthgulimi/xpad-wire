@@ -1,0 +1,4 @@
+# Virtual controller driver bindings (Windows only).
+# The ViGEmBus kernel driver must be installed separately:
+#   https://github.com/nefarius/ViGEmBus/releases
+vgamepad>=0.1.0
